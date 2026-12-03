@@ -58,7 +58,7 @@ export default function ManajemenCV() {
         <div className="bg-white p-6 rounded-3xl shadow-md border border-slate-200 mb-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <div className="inline-flex items-center gap-2 bg-[#FFE4E6] text-[#9F1239] px-3 py-1 rounded-full text-xs font-bold mb-2">
-              Modul 4 • Manajemen CV Ta'aruf
+              Manajemen CV Ta'aruf
             </div>
             <h1 className="text-2xl font-bold text-slate-900">Formulir CV 3 Tingkat</h1>
             <p className="text-slate-600 text-sm mt-1">Data dikelola secara berlapis untuk menjaga privasi dan kerahasiaan.</p>

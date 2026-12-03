@@ -125,7 +125,7 @@ export default function AdminPanel({ activeTab = 'overview', onTabChange, isDark
       <div className="mx-auto max-w-6xl space-y-6 px-4 sm:px-6 lg:px-8">
         <header className={`rounded-3xl border p-6 shadow-md ${isDarkMode ? 'border-slate-800 bg-slate-900' : 'border-slate-200 bg-white'}`}>
           <div className="mb-2 inline-flex items-center gap-2 rounded-full bg-[#FFE4E6] px-3 py-1 text-xs font-bold text-[#9F1239]">
-            Modul 8 · Panel Admin
+            Panel Admin
           </div>
           <h1 className={`admin-page-title text-2xl font-bold ${isDarkMode ? 'text-slate-100' : 'text-slate-900'}`}>{tabTitles[currentTab]}</h1>
           <p className={`mt-1 text-sm ${isDarkMode ? 'text-slate-400' : 'text-slate-600'}`}>{currentTab === 'overview' ? 'Ringkasan operasional komunitas.' : `Kelola ${tabTitles[currentTab].toLowerCase()} komunitas.`}</p>

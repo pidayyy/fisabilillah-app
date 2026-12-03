@@ -105,7 +105,7 @@ export const mockAdminUsers = [
 export const mockAdminReports = [
   { id: "r-101", pelapor: "Siti Aisyah", profil: "A. R.", kategori: "Komunikasi di luar alur", waktu: "16 Nov 2026", status: "Baru" },
   { id: "r-102", pelapor: "Ahmad Fauzi", profil: "M. F.", kategori: "Informasi profil perlu ditinjau", waktu: "15 Nov 2026", status: "Ditinjau" },
-  { id: "r-103", pelapor: "Nadia Aulia", profil: "Kandidat k-104", kategori: "Permintaan pemeriksaan keamanan", waktu: "14 Nov 2026", status: "Baru" },
+  { id: "r-103", pelapor: "Anggota Demo", profil: "Kandidat k-104", kategori: "Permintaan pemeriksaan keamanan", waktu: "14 Nov 2026", status: "Baru" },
   { id: "r-104", pelapor: "Tim Moderasi", profil: "B. S.", kategori: "Verifikasi akun", waktu: "13 Nov 2026", status: "Ditinjau" },
   { id: "r-105", pelapor: "Maryam Nabila", profil: "Amaliyah 30 hari", kategori: "Aktivitas berhasil diverifikasi", waktu: "12 Nov 2026", status: "Selesai" },
 ];

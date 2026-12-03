@@ -11,7 +11,7 @@ export default function ProsesTaaruf() {
         <div className="bg-white p-6 rounded-3xl shadow-md border border-slate-200 mb-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <div className="inline-flex items-center gap-2 bg-[#FFE4E6] text-[#9F1239] px-3 py-1 rounded-full text-xs font-bold mb-2">
-              Modul 6 • Proses Ta'aruf, Nadzhar & Khitbah
+              Proses Ta'aruf, Nadzhar & Khitbah
             </div>
             <h1 className="text-2xl font-bold text-slate-900">Status & Alur Ta'aruf Aktif</h1>
           </div>

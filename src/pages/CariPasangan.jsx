@@ -21,7 +21,7 @@ export default function CariPasangan() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8 text-center">
           <div className="inline-flex items-center gap-2 bg-[#FFE4E6] text-[#9F1239] px-3 py-1 rounded-full text-xs font-bold mb-2">
-            Modul 5 • Pencocokan & Discovery
+            Pencocokan & Discovery
           </div>
           <h1 className="text-2xl font-bold text-slate-900">Cari Pasangan (Syar'i Swipe)</h1>
         </div>

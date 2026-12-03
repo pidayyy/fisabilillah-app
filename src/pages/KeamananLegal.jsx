@@ -25,7 +25,7 @@ export default function KeamananLegal() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <header>
           <div className="inline-flex items-center gap-2 bg-[#FFE4E6] text-[#9F1239] px-3 py-1 rounded-full text-xs font-bold mb-2">
-            Modul 7 • Keamanan, Notifikasi & Legal
+            Keamanan, Notifikasi & Legal
           </div>
           <h1 className="text-2xl font-bold text-slate-900">Keamanan dan Pusat Bantuan</h1>
           <p className="mt-1 text-sm text-slate-600">Laporkan perilaku yang mengganggu, kelola blokir, dan tinjau panduan komunitas.</p>
